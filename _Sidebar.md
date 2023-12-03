@@ -28,8 +28,14 @@ Trong hệ sinh thái rừng gồm có các loài động vật sau đây: gấu
 
 - (Chuột chù và Chuột).
 
-Các nhà nghiên cứu cần biết giữa hai loài x và y thì chúng có chung những đối thủ cạnh tranh nào? Hãy viết chương trình để giúp các nhà nghiên cứu tìm ra đối thủ cạnh tranh chung của hai loài x và y
- (#include <stdio.h>
+Các nhà nghiên cứu cần biết giữa hai loài x và y thì chúng có chung những đối thủ cạnh tranh nào? Hãy viết chương trình để giúp các nhà nghiên cứu tìm ra đối thủ cạnh tranh chung của hai loài x và y.
+     
+> 
+***
+
+
+
+     #include <stdio.h>
 #define Max_E 100
 typedef struct {
 	int A[Max_E][Max_E];
@@ -121,6 +127,4 @@ int main(){
 }
     if(count==0) printf("KHONG CHUNG DOI THU");
 	
-})
-
-
+}
