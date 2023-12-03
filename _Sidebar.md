@@ -1,5 +1,5 @@
 
-***
+
 Trong hệ sinh thái rừng gồm có các loài động vật sau đây: gấu trúc, diều hâu, chim cú, sóc, quạ, thú có túi, chuột chù, chuột, chim gõ kiến. Những nhà nghiên cứu về hệ sinh thái này nhận thấy có sự tương tác của các loài vật này về nguồn thức ăn. Ví dụ: gấu trúc và cú cạnh tranh với nhau vì chúng có cùng nguồn thức ăn. Sự cạnh tranh được các nhà nghiên cứu tổng hợp lại như sau: 
 
 - (Gấu trúc và Chim cú)
@@ -30,12 +30,8 @@ Trong hệ sinh thái rừng gồm có các loài động vật sau đây: gấu
 
 Các nhà nghiên cứu cần biết giữa hai loài x và y thì chúng có chung những đối thủ cạnh tranh nào? Hãy viết chương trình để giúp các nhà nghiên cứu tìm ra đối thủ cạnh tranh chung của hai loài x và y.
      
-> 
-***
-
-
-
-     #include <stdio.h>
+```
+#include <stdio.h>
 #define Max_E 100
 typedef struct {
 	int A[Max_E][Max_E];
@@ -128,3 +124,4 @@ int main(){
     if(count==0) printf("KHONG CHUNG DOI THU");
 	
 }
+```
